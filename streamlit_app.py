@@ -5,7 +5,7 @@ import altair as alt
 st.title("Forecasting-Tool Showcase")
 
 uploaded_er = st.file_uploader(
-    "Erfolgsrechnung", accept_multiple_files=False, type="csv"
+    "Datei mit der Erfolgsrechnung", accept_multiple_files=False, type="csv"
 )
 if uploaded_er is not None:
     df_er = pd.read_csv(uploaded_er)
@@ -20,7 +20,7 @@ if uploaded_er is not None:
     st.altair_chart(chart_er)
 
 uploaded_bilanz = st.file_uploader(
-    "Bilanz", accept_multiple_files=False, type="csv"
+    "Datei mit der Bilanz", accept_multiple_files=False, type="csv"
 )
 if uploaded_bilanz is not None:
     df_bilanz = pd.read_csv(uploaded_bilanz)
@@ -35,7 +35,7 @@ if uploaded_bilanz is not None:
     st.altair_chart(chart_bilanz)
 
 uploaded_ir = st.file_uploader(
-    "Investitionsplanung", accept_multiple_files=False, type="csv"
+    "Datei mit der Investitionsplanung", accept_multiple_files=False, type="csv"
 )
 if uploaded_ir is not None:
     df_ir = pd.read_csv(uploaded_ir)
