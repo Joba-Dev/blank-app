@@ -28,7 +28,7 @@ if uploaded_ir is not None:
     st.session_state["IR"]=df_ir
 
     df_ir_edited = st.data_editor(st.session_state["IR"], key="ir_key", hide_index=True, num_rows="dynamic")
-    #st.bar_chart(df_ir_edited,x="Vorhaben",horizontal=True)
+    st.bar_chart(df_ir_edited,x="Vorhaben",horizontal=True)
     
     # --- Änderungen erkennen und kumulativ in Bilanz übertragen ---
     if not df_ir_edited.equals(st.session_state["IR"]):
